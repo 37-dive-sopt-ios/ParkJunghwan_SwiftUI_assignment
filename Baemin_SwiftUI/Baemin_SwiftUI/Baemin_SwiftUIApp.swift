@@ -11,7 +11,7 @@ import SwiftUI
 struct Baemin_SwiftUIApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CustomTabBarView()
         }
     }
 }
